@@ -3,4 +3,4 @@ Original Web Address: http://cs12students.dce.harvard.edu/~aruzek/A1_PumpKInSeaS
 
 Screenshots:
 
-![](Fantastic-Plants/screenshots/404.png)
+![](https://github.com/ARuzek/Fantastic-Plants/blob/master/screenshots/homepage.png?raw=true)
